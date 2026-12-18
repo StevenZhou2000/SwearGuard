@@ -127,7 +127,7 @@ try {
         Say '第 1/4 步：PyTorch 已安装，跳过。'
     }
 
-    if ((-not (Test-Path -LiteralPath (Join-Path $deps 'transformers\__init__.py'))) -or (-not (Test-Path -LiteralPath (Join-Path $deps 'cloudpickle\__init__.py')))) {
+    if ((-not (Test-Path -LiteralPath (Join-Path $deps 'transformers\__init__.py'))) -or (-not (Test-Path -LiteralPath (Join-Path $deps 'cloudpickle\__init__.py'))) -or (-not (Test-Path -LiteralPath (Join-Path $deps 'narwhals\__init__.py')))) {
         Say '第 2/4 步：安装 Qwen3-ASR 运行所需的 Python 依赖（使用上海交大 PyPI 镜像）…'
         $packages = @(
             'sympy==1.14.0', 'networkx==3.7', 'jinja2==3.1.6', 'filelock==4.6.2', 'fsspec==2026.9.0',
@@ -135,7 +135,7 @@ try {
             'transformers==4.57.6', 'tokenizers==0.22.2', 'huggingface_hub==0.36.2', 'safetensors==0.8.0',
             'regex==2026.12.10', 'requests==2.34.2', 'tqdm==4.70.2', 'pyyaml==6.0.5', 'packaging==26.4',
             'certifi==2026.11.20', 'charset_normalizer==3.5.3', 'idna==3.22', 'urllib3==2.8.1',
-            'numpy==2.5.5', 'scipy==1.18.1', 'joblib==1.6.0', 'cloudpickle==3.1.3', 'threadpoolctl==3.8.0', 'scikit_learn==1.10.0',
+            'numpy==2.5.5', 'scipy==1.18.1', 'joblib==1.6.0', 'cloudpickle==3.1.3', 'narwhals==2.31.0', 'threadpoolctl==3.8.0', 'scikit_learn==1.10.0',
             'llvmlite==0.50.0', 'numba==0.68.1', 'decorator==5.3.2', 'lazy_loader==0.6', 'msgpack==1.2.4',
             'pooch==1.9.0', 'soxr==1.2.0', 'platformdirs==4.16.0', 'colorama==0.4.6', 'six==1.17.0',
             'librosa==1.0.1', 'soundfile==0.14.0', 'cffi==2.1.1', 'pycparser==3.12',
