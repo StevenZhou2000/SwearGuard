@@ -1,0 +1,40 @@
+# build output
+bin/
+*.exe
+*.dll
+*.pdb
+
+# local test/runtime artifacts
+tests/*.exe
+tests/app.pid
+tests/dlprobe/
+tools/pydeps/
+tools/qwen_pkg/
+tools/pip_cache/
+# extracted from release bundles at install time
+tools/pip_bundle/
+tools/qwen_asr_patch/
+w_out.txt
+w_err.txt
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local app data/logs
+data/log.txt
+data/asr.log
+asr/pydeps/
+asr/qwen_deps/
+asr/models/
+asr/python/
+asr/packages/
+asr/tmp/
+asr/hf_home/
+asr/install.log
+asr/qwen_ready.txt
+
+# publish staging
+release/
+dist/
